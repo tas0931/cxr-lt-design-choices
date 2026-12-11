@@ -1,0 +1,21 @@
+class,group,unseen_in_task2,n_train,n_val,n_test
+No Finding,frequent,False,44625,6766,8015
+Infiltration,frequent,False,12739,1996,5159
+Effusion,frequent,False,7919,1663,3735
+Atelectasis,frequent,False,7587,1272,2700
+Nodule,frequent,False,4359,667,1305
+Mass,frequent,False,3689,764,1329
+Consolidation,frequent,False,2626,544,1497
+Pneumothorax,frequent,False,2432,764,2106
+Pleural Thickening,frequent,False,1998,485,902
+Cardiomegaly,frequent,False,1590,318,868
+Emphysema,frequent,False,1327,272,917
+Edema,frequent,False,1283,269,751
+Fibrosis,frequent,False,1138,183,365
+Subcutaneous Emphysema,rare,True,957,221,813
+Pneumonia,rare,False,806,173,452
+Tortuous Aorta,rare,True,598,49,95
+Calcification of the Aorta,rare,True,368,32,55
+Pneumoperitoneum,rare,True,214,33,69
+Hernia,rare,True,130,35,62
+Pneumomediastinum,rare,True,88,22,143
